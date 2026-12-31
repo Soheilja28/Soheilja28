@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 👋 Hi, I'm Soheil Jalali
 💻 Software Developer | IT Researcher | Digital Health & AI Enthusiast
 
 I'm a Software Developer and IT Researcher passionate about building smart, scalable, and impactful software solutions.
