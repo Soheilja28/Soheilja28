@@ -9,7 +9,7 @@ With experience in developing healthcare information systems, management dashboa
 
 I'm always exploring new technologies, improving my skills, and building solutions that make a difference.
 
-Visit our [website]([https://tira-dev.com/](https://my.novapixels.ir/)) 😊
+Visit our [website]([https://my.novapixels.ir/]) 😊
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://https://www.linkedin.com/in/soheil-jalali-1a9213301/) 
