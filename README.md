@@ -21,6 +21,8 @@ Visit our [website](https://my.novapixels.ir/) 😊
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soheil-jalali-1a9213301/) 
+
+[![Website](https://img.shields.io/badge/Website-my.novapixels.ir-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my.novapixels.ir/)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Soheilja28&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Soheilja28&theme=dark&hide_border=false)<br/>
