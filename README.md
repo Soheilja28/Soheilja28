@@ -11,6 +11,14 @@ I'm always exploring new technologies, improving my skills, and building solutio
 
 Visit our [website](https://my.novapixels.ir/) 😊
 
+🚀 What I Do
+
+- 🏥 Digital Health & HIS: Healthcare information systems and hospital software solutions.
+- 💻 Software Development: Web applications, business systems, and custom software.
+- 🤖 AI & Automation: Intelligent solutions and workflow automation.
+- 📊 Data Analytics: Data-driven dashboards and business intelligence with Power BI.
+- 🎨 UI/UX: Designing intuitive and user-friendly interfaces.
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soheil-jalali-1a9213301/) 
 # 📊 GitHub Stats:
