@@ -1,5 +1,13 @@
 # 💫 About Me:
-In the fast-paced world of technology, <b>Soheil Jalali </b>, as a programmer, is trying to move the boundaries of creativity and innovation.<br><br>By mastering programming languages such as Python, C#, C++, JavaScript, I have been able to answer many technical challenges. <br>I'm well aware that every line of code is an opportunity to solve a puzzle and create solutions that make life easir.<br><br>My goal is to design attractive websites and develop practical applications, and I am always looking for new experiences.<br>
+💻 Software Developer | IT Researcher | Digital Health & AI Enthusiast
+
+I'm a Software Developer and IT Researcher passionate about building smart, scalable, and impactful software solutions.
+
+My work focuses on Digital Health, Hospital Information Systems (HIS), Web Application Development, AI-driven solutions, Workflow Automation, and Data Analytics.
+
+With experience in developing healthcare information systems, management dashboards, web applications, and business automation solutions, I enjoy turning complex challenges into practical and efficient technologies.
+
+I'm always exploring new technologies, improving my skills, and building solutions that make a difference.
 
 Visit our [website](https://tira-dev.com/) 😊
 
